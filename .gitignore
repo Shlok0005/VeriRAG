@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+data/models/
+
+# env files (keep .env.example)
+.env
+.env.local
+.env.*.local
+data/bench/
